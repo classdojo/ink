@@ -1,0 +1,16 @@
+{
+  "name": "@hackerman/ink-editor",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "types": "./build/index.d.ts",
+    "default": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "peerDependencies": {
+    "ink": ">=6.0.0",
+    "react": ">=19.0.0"
+  }
+}
